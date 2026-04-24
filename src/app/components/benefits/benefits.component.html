@@ -1,0 +1,19 @@
+<section class="benefits" id="beneficios">
+  <p class="section-tag">// ¿Por qué elegirnos?</p>
+  <h2>Beneficios que<br>marcan la diferencia</h2>
+
+  <div class="benefits-grid">
+    <div class="benefit-card" *ngFor="let b of benefits">
+      <span class="icon">{{ b.icon }}</span>
+      <h3>{{ b.title }}</h3>
+      <p>{{ b.desc }}</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat" *ngFor="let s of stats">
+      <strong>{{ s.value }}</strong>
+      <span>{{ s.label }}</span>
+    </div>
+  </div>
+</section>

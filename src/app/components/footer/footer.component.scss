@@ -1,0 +1,69 @@
+.footer {
+  background: #050508;
+  border-top: 1px solid var(--border);
+  padding: 4rem 5% 2rem;
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+
+    .brand {
+      h3 {
+        font-family: 'Bebas Neue', cursive;
+        font-size: 1.8rem;
+        color: var(--accent);
+        margin-bottom: 0.8rem;
+      }
+      p { color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
+    }
+
+    .footer-links {
+      h4 {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+        color: var(--text);
+        margin-bottom: 1rem;
+      }
+      ul { list-style: none; }
+      li { margin-bottom: 0.5rem; }
+      a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: color 0.2s;
+        &:hover { color: var(--accent); }
+      }
+    }
+  }
+
+  .footer-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    p { color: var(--muted); font-size: 0.85rem; }
+
+    .socials {
+      display: flex;
+      gap: 1rem;
+      span {
+        color: var(--muted);
+        cursor: pointer;
+        font-size: 0.9rem;
+        font-weight: 700;
+        transition: color 0.2s;
+        &:hover { color: var(--accent); }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .footer-top { grid-template-columns: 1fr 1fr; }
+  }
+}

@@ -1,0 +1,20 @@
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <p class="tagline">🎧 La música que te mueve</p>
+    <h1>Tu universo<br><span class="accent">sonoro</span><br>sin límites</h1>
+    <p class="desc">Millones de canciones, podcasts y playlists. Todo en un solo lugar. Sin interrupciones.</p>
+    <div class="cta-group">
+      <button class="btn-primary" (click)="onStart()">Empieza Gratis</button>
+      <button class="btn-secondary" (click)="onDemo()">▶ Ver demo</button>
+    </div>
+    <p class="note">✓ Sin tarjeta de crédito &nbsp;·&nbsp; ✓ Cancela cuando quieras</p>
+  </div>
+  <div class="hero-visual">
+    <div class="disc">
+      <div class="disc-inner">🎵</div>
+    </div>
+    <div class="bars">
+      <span *ngFor="let b of bars" [style.height]="b + 'px'"></span>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,22 @@
+<footer class="footer">
+  <div class="footer-top">
+    <div class="brand">
+      <h3>🎵 SoundWave</h3>
+      <p>La plataforma de streaming musical que te conecta con el sonido del mundo.</p>
+    </div>
+    <div class="footer-links" *ngFor="let col of footerCols">
+      <h4>{{ col.title }}</h4>
+      <ul>
+        <li *ngFor="let link of col.links">
+          <a href="#" (click)="$event.preventDefault()">{{ link }}</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 SoundWave. Todos los derechos reservados.</p>
+    <div class="socials">
+      <span *ngFor="let s of socials" (click)="openSocial(s)">{{ s }}</span>
+    </div>
+  </div>
+</footer>

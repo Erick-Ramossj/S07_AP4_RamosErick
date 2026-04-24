@@ -1,0 +1,55 @@
+.benefits {
+  padding: 6rem 5%;
+  background: var(--bg);
+
+  .section-tag {
+    color: var(--accent);
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 4rem;
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 5rem;
+  }
+
+  .benefit-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 2rem;
+    transition: border-color 0.2s;
+
+    &:hover { border-color: var(--accent); }
+
+    .icon { font-size: 2rem; display: block; margin-bottom: 1rem; }
+    h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+    p { color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    border-top: 1px solid var(--border);
+    padding-top: 3rem;
+
+    .stat {
+      text-align: center;
+      strong {
+        display: block;
+        font-family: 'Bebas Neue', cursive;
+        font-size: 3rem;
+        color: var(--accent);
+      }
+      span { color: var(--muted); font-size: 0.9rem; }
+    }
+  }
+}
